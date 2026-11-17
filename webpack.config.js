@@ -17,6 +17,7 @@ const NODE_ONLY_SCRIPTS = new Set([
   'sync-env-from-fvtt-config.js',
   'namer.js',
   'status-effects.js',
+  'bystanders.js',
   'table-ids.js'
 ])
 
@@ -62,6 +63,9 @@ function copyList() {
   ]
   if (fs.existsSync(path.join(rootFolder, 'assets'))) {
     list.push({ from: 'assets', to: 'assets' })
+  }
+  if (fs.existsSync(path.join(rootFolder, 'lang'))) {
+    list.push({ from: 'lang', to: 'lang' })
   }
   if (fs.existsSync(path.join(rootFolder, 'packs'))) {
     list.push({ from: 'packs', to: 'packs' })

@@ -16,6 +16,18 @@
     }
   ],
   "flags": {},
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "documentTypes": {
+    "RegionBehavior": {
+      "bystanders": {}
+    }
+  },
   "esmodules": [
     "scripts/init.js"
   ],

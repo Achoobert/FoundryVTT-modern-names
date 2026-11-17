@@ -77,7 +77,7 @@ jobs:
           staging=$(mktemp -d)
           cp ./module-release.json "$staging/module.json"
           cp LICENSE "$staging/"
-          cp -r scripts packs assets "$staging/"
+          cp -r scripts packs assets lang "$staging/"
           (cd "$staging" && zip -r "$GITHUB_WORKSPACE/module.zip" .)
 
           mv ./module-release.json ./module.json
