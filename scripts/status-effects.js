@@ -14,7 +14,8 @@ export const MODERN_STATUS_EFFECTS = [
   { id: 'downers', name: 'Downers', icon: 'square-bottle.svg' },
   { id: 'medicated', name: 'Medicated', icon: 'pill.svg' },
   { id: 'cigar', name: 'Cigar', icon: 'cigar.svg' },
-  { id: 'aroused', name: 'Aroused', icon: 'smitten.svg' }
+  { id: 'aroused', name: 'Aroused', icon: 'smitten.svg' },
+  { id: 'nude', name: 'Nude', icon: 'sensuousness.svg' }
 ]
 
 /** Runs on `setup` so it lands after systems (e.g. CoC7) replace CONFIG.statusEffects. */

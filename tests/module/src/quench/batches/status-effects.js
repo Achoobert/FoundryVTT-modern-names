@@ -12,7 +12,8 @@ const EXPECTED = [
   'downers',
   'medicated',
   'cigar',
-  'aroused'
+  'aroused',
+  'nude'
 ]
 
 export default function register (quench) {
