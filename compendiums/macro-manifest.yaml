@@ -10,6 +10,9 @@ folders:
   - _id: IJVR5NrpyCCUDWtM
     name: Traits
     color: '#75844c'
+  - _id: rNdNpcFldr7Kq2Xm
+    name: Random NPC
+    color: '#75844c'
 
 reset:
   _id: coc7macrofixtok1
@@ -21,6 +24,12 @@ traits:
   name: Random Traits
   folder: IJVR5NrpyCCUDWtM
   img: icons/sundries/books/book-red-exclamation.webp
+
+npc:
+  _id: rNdNpcMacro4Hw9T
+  name: Random NPC
+  folder: rNdNpcFldr7Kq2Xm
+  img: icons/environment/people/commoner.webp
 
 random:
   - _id: coc7macrandmaleA

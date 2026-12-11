@@ -1,0 +1,921 @@
+{
+  "name": "Basic NPC",
+  "type": "npc",
+  "system": {
+    "characteristics": {
+      "str": {
+        "value": 60,
+        "formula": ""
+      },
+      "con": {
+        "value": 40,
+        "formula": ""
+      },
+      "siz": {
+        "value": 60,
+        "formula": ""
+      },
+      "dex": {
+        "value": 50,
+        "formula": ""
+      },
+      "int": {
+        "value": 65,
+        "formula": ""
+      },
+      "app": {
+        "value": 50,
+        "formula": ""
+      },
+      "pow": {
+        "value": 50,
+        "formula": ""
+      },
+      "edu": {
+        "value": 60,
+        "formula": ""
+      }
+    },
+    "attribs": {
+      "hp": {
+        "value": 10,
+        "max": 10,
+        "auto": true
+      },
+      "mp": {
+        "value": 10,
+        "max": 10,
+        "auto": true
+      },
+      "mov": {
+        "value": 8,
+        "auto": true,
+        "type": "walk"
+      },
+      "build": {
+        "value": 0,
+        "auto": true
+      },
+      "db": {
+        "value": "0",
+        "auto": true
+      },
+      "armor": {
+        "value": "0",
+        "notes": false
+      },
+      "lck": {
+        "value": null
+      },
+      "san": {
+        "value": null,
+        "max": 99,
+        "dailyLoss": 0,
+        "dailyLimit": 0,
+        "auto": true
+      }
+    },
+    "infos": {
+      "type": "",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "description": {
+      "keeper": ""
+    },
+    "special": {
+      "sanLoss": {
+        "checkPassed": "",
+        "checkFailled": ""
+      },
+      "attacksPerRound": "1",
+      "movement": [],
+      "macros": []
+    },
+    "conditions": {
+      "criticalWounds": {
+        "value": false
+      },
+      "unconscious": {
+        "value": false
+      },
+      "dying": {
+        "value": false
+      },
+      "dead": {
+        "value": false
+      },
+      "prone": {
+        "value": false
+      },
+      "tempoInsane": {
+        "value": false,
+        "realTime": false,
+        "duration": 0
+      },
+      "indefInsane": {
+        "value": false
+      }
+    },
+    "books": [],
+    "biography": {
+      "personalDescription": {
+        "value": ""
+      }
+    },
+    "config": {
+      "luckAvoidUnconsciousness": 1
+    },
+    "flags": {
+      "locked": true,
+      "displayFormula": false,
+      "panelSkills": true,
+      "panelCombat": true,
+      "panelInventory": true,
+      "panelInventoryItems": true,
+      "panelInventoryBooks": true,
+      "panelInventorySpells": true,
+      "panelInventoryTalents": true,
+      "panelInventoryWeapons": true,
+      "panelInventoryArmor": true,
+      "panelInventoryStatuses": true,
+      "panelLuckSpend": false,
+      "panelNotes": true,
+      "panelMacros": true,
+      "panelEffects": false,
+      "panelKeeper": false
+    }
+  },
+  "img": "systems/CoC7/assets/game-icons/lorc/cultist.svg",
+  "prototypeToken": {
+    "name": "Basic NPC",
+    "displayName": 30,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "systems/CoC7/assets/game-icons/lorc/cultist.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "attribs.hp"
+    },
+    "bar2": {
+      "attribute": "attribs.san"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "name": "Climb",
+      "img": "systems/CoC7/assets/game-icons/delapouite/mountain-road.svg",
+      "type": "skill",
+      "system": {
+        "skillName": "Climb",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "35",
+        "adjustments": {
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0,
+          "base": 35
+        },
+        "properties": {
+          "push": true,
+          "noxpgain": false,
+          "special": false,
+          "rarity": false,
+          "fighting": false,
+          "firearm": false,
+          "ranged": false,
+          "requiresname": false,
+          "picknameonly": false,
+          "own": false,
+          "keepbasevalue": false
+        },
+        "flags": {
+          "archetype": false,
+          "developement": false,
+          "experiencePackage": false,
+          "occupation": false
+        }
+      },
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "type": "skill",
+      "name": "Drive Auto",
+      "system": {
+        "skillName": "Drive Auto",
+        "specialization": "",
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false,
+          "noxpgain": false,
+          "rarity": false,
+          "push": false,
+          "fighting": false,
+          "firearm": false,
+          "ranged": false,
+          "requiresname": false,
+          "picknameonly": false,
+          "own": false,
+          "keepbasevalue": false
+        },
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "flags": {
+          "archetype": false,
+          "developement": false,
+          "experiencePackage": false,
+          "occupation": false
+        }
+      },
+      "flags": {},
+      "img": "systems/CoC7/assets/game-icons/delapouite/skills.svg",
+      "effects": []
+    },
+    {
+      "name": "Jump",
+      "img": "systems/CoC7/assets/game-icons/delapouite/jump-across.svg",
+      "type": "skill",
+      "system": {
+        "skillName": "Jump",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "30",
+        "adjustments": {
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0,
+          "base": 30
+        },
+        "properties": {
+          "push": true,
+          "noxpgain": false,
+          "special": false,
+          "rarity": false,
+          "fighting": false,
+          "firearm": false,
+          "ranged": false,
+          "requiresname": false,
+          "picknameonly": false,
+          "own": false,
+          "keepbasevalue": false
+        },
+        "flags": {
+          "archetype": false,
+          "developement": false,
+          "experiencePackage": false,
+          "occupation": false
+        }
+      },
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Listen",
+      "img": "systems/CoC7/assets/game-icons/delapouite/sound-on.svg",
+      "type": "skill",
+      "system": {
+        "skillName": "Listen",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "35",
+        "adjustments": {
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0,
+          "base": 35
+        },
+        "properties": {
+          "push": true,
+          "noxpgain": false,
+          "special": false,
+          "rarity": false,
+          "fighting": false,
+          "firearm": false,
+          "ranged": false,
+          "requiresname": false,
+          "picknameonly": false,
+          "own": false,
+          "keepbasevalue": false
+        },
+        "flags": {
+          "archetype": false,
+          "developement": false,
+          "experiencePackage": false,
+          "occupation": false
+        }
+      },
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Psychology",
+      "img": "systems/CoC7/assets/game-icons/delapouite/all-seeing-eye.svg",
+      "type": "skill",
+      "system": {
+        "skillName": "Psychology",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "30",
+        "adjustments": {
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0,
+          "base": 30
+        },
+        "properties": {
+          "push": true,
+          "noxpgain": false,
+          "special": false,
+          "rarity": false,
+          "fighting": false,
+          "firearm": false,
+          "ranged": false,
+          "requiresname": false,
+          "picknameonly": false,
+          "own": false,
+          "keepbasevalue": false
+        },
+        "flags": {
+          "archetype": false,
+          "developement": false,
+          "experiencePackage": false,
+          "occupation": false
+        }
+      },
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Spot Hidden",
+      "img": "systems/CoC7/assets/game-icons/lorc/magnifying-glass.svg",
+      "type": "skill",
+      "system": {
+        "skillName": "Spot Hidden",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "35",
+        "adjustments": {
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0,
+          "base": 35
+        },
+        "properties": {
+          "push": true,
+          "noxpgain": false,
+          "special": false,
+          "rarity": false,
+          "fighting": false,
+          "firearm": false,
+          "ranged": false,
+          "requiresname": false,
+          "picknameonly": false,
+          "own": false,
+          "keepbasevalue": false
+        },
+        "flags": {
+          "archetype": false,
+          "developement": false,
+          "experiencePackage": false,
+          "occupation": false
+        }
+      },
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Stealth",
+      "img": "systems/CoC7/assets/game-icons/lorc/hidden.svg",
+      "type": "skill",
+      "system": {
+        "skillName": "Stealth",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "35",
+        "adjustments": {
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0,
+          "base": 35
+        },
+        "properties": {
+          "push": true,
+          "noxpgain": false,
+          "special": false,
+          "rarity": false,
+          "fighting": false,
+          "firearm": false,
+          "ranged": false,
+          "requiresname": false,
+          "picknameonly": false,
+          "own": false,
+          "keepbasevalue": false
+        },
+        "flags": {
+          "archetype": false,
+          "developement": false,
+          "experiencePackage": false,
+          "occupation": false
+        }
+      },
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Swim",
+      "type": "skill",
+      "system": {
+        "description": {
+          "value": "<p>See the \"The Cthulhu by Gaslight Investigators Guide\" page 96</p>",
+          "keeper": ""
+        },
+        "skillName": "Swim",
+        "specialization": "",
+        "base": "25",
+        "properties": {
+          "push": true,
+          "noxpgain": false,
+          "special": false,
+          "rarity": false,
+          "fighting": false,
+          "firearm": false,
+          "ranged": false,
+          "requiresname": false,
+          "picknameonly": false,
+          "own": false,
+          "keepbasevalue": false
+        },
+        "adjustments": {
+          "base": 25,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "flags": {
+          "archetype": false,
+          "developement": false,
+          "experiencePackage": false,
+          "occupation": false
+        }
+      },
+      "flags": {},
+      "img": "systems/CoC7/assets/game-icons/delapouite/swimfins.svg",
+      "effects": []
+    },
+    {
+      "name": "Throw",
+      "img": "systems/CoC7/assets/game-icons/delapouite/throwing-ball.svg",
+      "type": "skill",
+      "system": {
+        "skillName": "Throw",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0,
+          "base": 40
+        },
+        "properties": {
+          "special": false,
+          "fighting": false,
+          "noxpgain": false,
+          "rarity": false,
+          "push": false,
+          "firearm": false,
+          "ranged": false,
+          "requiresname": false,
+          "picknameonly": false,
+          "own": false,
+          "keepbasevalue": false
+        },
+        "flags": {
+          "archetype": false,
+          "developement": false,
+          "experiencePackage": false,
+          "occupation": false
+        }
+      },
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Dodge",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "type": "skill",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "25",
+        "adjustments": {
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0,
+          "base": 25
+        },
+        "properties": {
+          "noxpgain": false,
+          "special": false,
+          "rarity": false,
+          "push": false,
+          "fighting": false,
+          "firearm": false,
+          "ranged": false,
+          "requiresname": false,
+          "picknameonly": false,
+          "own": false,
+          "keepbasevalue": false
+        },
+        "flags": {
+          "archetype": false,
+          "developement": false,
+          "experiencePackage": false,
+          "occupation": false
+        }
+      },
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Fighting (Brawl)",
+      "img": "systems/CoC7/assets/game-icons/lorc/mailed-fist.svg",
+      "type": "skill",
+      "system": {
+        "skillName": "Brawl",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0,
+          "base": 40
+        },
+        "properties": {
+          "special": true,
+          "fighting": true,
+          "noxpgain": false,
+          "rarity": false,
+          "push": false,
+          "firearm": false,
+          "ranged": false,
+          "requiresname": false,
+          "picknameonly": false,
+          "own": false,
+          "keepbasevalue": false
+        },
+        "flags": {
+          "archetype": false,
+          "developement": false,
+          "experiencePackage": false,
+          "occupation": false
+        }
+      },
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Brawl",
+      "type": "weapon",
+      "system": {
+        "skill": {
+          "main": {
+            "id": "nqvBz4e9xQ0pKM37",
+            "name": "Fighting (Brawl)"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "",
+            "damage": "1D3"
+          },
+          "long": {
+            "value": "",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "mnvr": false,
+          "addb": false,
+          "ahdb": false,
+          "thrown": false,
+          "shotgun": false,
+          "dbrl": false,
+          "impl": false,
+          "brst": false,
+          "auto": false,
+          "slnt": false,
+          "spcl": false,
+          "mont": false,
+          "blst": false,
+          "stun": false,
+          "rare": false,
+          "burn": false
+        },
+        "description": {
+          "value": "<p>+1 with knuckledusters</p>",
+          "special": "",
+          "keeper": ""
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "img": "icons/svg/sword.svg",
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Knife",
+      "type": "weapon",
+      "system": {
+        "skill": {
+          "main": {
+            "id": "nqvBz4e9xQ0pKM37",
+            "name": "Fighting (Brawl)"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "",
+            "damage": "1D4+2"
+          },
+          "long": {
+            "value": "",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "mnvr": false,
+          "addb": false,
+          "ahdb": false,
+          "thrown": false,
+          "shotgun": false,
+          "dbrl": false,
+          "impl": false,
+          "brst": false,
+          "auto": false,
+          "slnt": false,
+          "spcl": false,
+          "mont": false,
+          "blst": false,
+          "stun": false,
+          "rare": false,
+          "burn": false
+        },
+        "description": {
+          "value": "",
+          "special": "",
+          "keeper": ""
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "img": "icons/svg/sword.svg",
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Club",
+      "type": "weapon",
+      "system": {
+        "skill": {
+          "main": {
+            "id": "nqvBz4e9xQ0pKM37",
+            "name": "Fighting (Brawl)"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "",
+            "damage": "1D6"
+          },
+          "long": {
+            "value": "",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "mnvr": false,
+          "addb": false,
+          "ahdb": false,
+          "thrown": false,
+          "shotgun": false,
+          "dbrl": false,
+          "impl": false,
+          "brst": false,
+          "auto": false,
+          "slnt": false,
+          "spcl": false,
+          "mont": false,
+          "blst": false,
+          "stun": false,
+          "rare": false,
+          "burn": false
+        },
+        "description": {
+          "value": "",
+          "special": "",
+          "keeper": ""
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "img": "icons/svg/sword.svg",
+      "effects": [],
+      "flags": {}
+    }
+  ],
+  "effects": [],
+  "flags": {}
+}

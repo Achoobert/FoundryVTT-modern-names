@@ -1,5 +1,6 @@
 import { MODULE_ID } from './table-ids.js'
-import { applyRandomName, resetTokenNames } from './namer.js'
+import { resetTokenNames } from './namer.js'
+import { applyRandomName, createBasicNpc, createRandomNpc } from './npc.js'
 import { applyTraits } from './traits.js'
 import { registerStatusEffects } from './status-effects.js'
 import {
@@ -15,6 +16,8 @@ Hooks.once('init', () => {
     applyRandomName,
     resetTokenNames,
     applyTraits,
+    createBasicNpc,
+    createRandomNpc,
     bystanders: { laneFor, pickWeighted, rollRange }
   }
   registerBystanders()

@@ -35,6 +35,28 @@ Use **`latest/download`**, not `download/latest`. Tags include a **`v`** prefix 
 https://github.com/Achoobert/FoundryVTT-modern-names/releases/download/v0.1.0/module.json
 ```
 
+## Sidewalk Bystanders (region behavior)
+
+Fake foot traffic for city scenes.
+
+1. Make a civilian actor. In its prototype token, turn on **Randomize Wildcard Images** and point the image at a wildcard path (e.g. `tokens/civilians/*.webp`).
+2. Draw a long, thin rectangle region along the sidewalk.
+3. Add a **Sidewalk Bystanders** behavior and drop in one or more actors. Each actor has a weight; weights are relative, so civilian `99` + police officer `1` makes about 1% of walkers police.
+
+While the game is unpaused, the GM's client spawns a token at one short edge, walks it to the other short edge, then deletes it. Each one gets a random modern name.
+
+Spawn interval, max walkers, and speed are min/max ranges. Each spawn rolls a new wait, each walker rolls its own speed, and the walker cap is re-rolled every spawn, so the crowd thins and thickens instead of ticking like a clock.
+
+## Random NPC
+
+One click, one new NPC. The **Random NPC** macro picks a random culture and gender, rolls a name, rolls all the trait tables (personality, look, style, goal, method) into the actor's description, and makes a new actor from a basic stat block for your system.
+
+- The actor goes in the **Random Basic NPC** actor folder (made if missing).
+- Its token is linked, and one is dropped in the middle of your current view.
+- The **Actor Namer** macros do the same with their own culture and gender when no token is selected. With tokens selected they rename them, like before.
+
+Supported systems: Call of Cthulhu 7e (`CoC7`), Mothership (`mosh`), Delta Green (`deltagreen`), Blades 68 (`blades68`). Stat blocks live in `scripts/npc-templates/`.
+
 ## Development
 
 1. Copy [`fvtt.config.example.js`](fvtt.config.example.js) → `fvtt.config.js`. Set `userDataPath` to your Foundry user data folder.
@@ -60,7 +82,7 @@ Day to day:
 1. Set `testWorldName` and `testSystemManifestUrl` in `fvtt.config.js` (see example).
 2. `npm run build:all` on the host.
 3. `npm run startDevEnv` — syncs `.env`, installs Quench + test system + world, starts Foundry 14 in Docker → http://localhost:30000 (`npm run stopDevEnv` to tear down).
-4. In-world: Quench → batches `modern-names.api`, `modern-names.compendiums`, `modern-names.rolls`.
+4. In-world: Quench → batches `modern-names.api`, `modern-names.compendiums`, `modern-names.rolls`, `modern-names.bystanders`, `modern-names.npc`.
 5. `npm run test` (interactive Cypress) or `npm run test:ci` (headless). Both expect a running Foundry: run `npm run startDevEnv` first (CI boots it in the workflow).
 
 Missing Cypress binary: `npm run cypress:install`.

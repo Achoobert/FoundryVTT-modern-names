@@ -1,0 +1,385 @@
+{
+  "name": "Basic NPC",
+  "type": "creature",
+  "img": "icons/svg/mystery-man.svg",
+  "items": [
+    {
+      "name": "Melee Attack",
+      "type": "weapon",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Attack from the adventure stat block.</p>",
+        "antiArmor": false,
+        "damage": "1d10",
+        "ammo": 10,
+        "shots": 1,
+        "curShots": 0,
+        "shotsPerFire": "1",
+        "useAmmo": false,
+        "ammoType": "",
+        "wound": "",
+        "critDmg": "",
+        "woundEffect": "",
+        "bonus": 0,
+        "weight": 0,
+        "cost": 0,
+        "ranges": {
+          "short": 0,
+          "medium": 0,
+          "long": 0,
+          "value": "Adjacent"
+        },
+        "settings": {
+          "firstEdition": false
+        }
+      },
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Combat Knife",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p>A fighting knife for hand-to-hand or close combat fighting.</p>",
+        "antiArmor": false,
+        "damage": "1d5 [+]",
+        "ammo": 0,
+        "shots": 0,
+        "curShots": 0,
+        "shotsPerFire": "0",
+        "useAmmo": false,
+        "ammoType": "",
+        "wound": "",
+        "critDmg": "",
+        "woundEffect": "Bleeding [-]",
+        "bonus": 0,
+        "weight": 0,
+        "cost": 80,
+        "ranges": {
+          "short": 0,
+          "medium": 0,
+          "long": 0,
+          "value": "Adjacent"
+        },
+        "settings": {
+          "firstEdition": false
+        }
+      },
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Crowbar",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "",
+        "antiArmor": false,
+        "damage": "1d5",
+        "ammo": 0,
+        "shots": 0,
+        "curShots": 0,
+        "shotsPerFire": "0",
+        "useAmmo": false,
+        "ammoType": "",
+        "wound": "",
+        "critDmg": "",
+        "woundEffect": "Blunt Force [-]",
+        "bonus": 0,
+        "weight": 0,
+        "cost": 25,
+        "ranges": {
+          "short": 0,
+          "medium": 0,
+          "long": 0,
+          "value": "Adjacent"
+        },
+        "settings": {
+          "firstEdition": false
+        }
+      },
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Revolver",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p>A repeating handgun that has a multichambered cylinder behind a single barrel.</p>",
+        "antiArmor": false,
+        "damage": "1d10+1",
+        "ammo": 0,
+        "shots": 6,
+        "curShots": 6,
+        "shotsPerFire": "1",
+        "useAmmo": true,
+        "ammoType": "",
+        "wound": "",
+        "critDmg": "",
+        "woundEffect": "Gunshot",
+        "bonus": 0,
+        "weight": 0,
+        "cost": 750,
+        "ranges": {
+          "short": 0,
+          "medium": 0,
+          "long": 0,
+          "value": "Close"
+        },
+        "settings": {
+          "firstEdition": false
+        }
+      },
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Unarmed",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p>Hands with the fingers closed tightly into the palm. Does Str/10 damage at Adjacent Range.</p>",
+        "antiArmor": false,
+        "damage": "Str/10",
+        "ammo": 0,
+        "shots": 0,
+        "curShots": 0,
+        "shotsPerFire": "0",
+        "useAmmo": false,
+        "ammoType": "",
+        "wound": "",
+        "critDmg": "",
+        "woundEffect": "Blunt Force",
+        "bonus": 0,
+        "weight": 0,
+        "cost": 0,
+        "ranges": {
+          "short": 0,
+          "medium": 0,
+          "long": 0,
+          "value": "Adjacent"
+        },
+        "settings": {
+          "firstEdition": false
+        }
+      },
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Combat Shotgun",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "",
+        "antiArmor": false,
+        "damage": "4d10",
+        "ammo": 0,
+        "shots": 4,
+        "curShots": 4,
+        "shotsPerFire": "1",
+        "useAmmo": true,
+        "ammoType": "",
+        "wound": "",
+        "critDmg": "",
+        "woundEffect": "Gunshot",
+        "bonus": 0,
+        "weight": 0,
+        "cost": 1400,
+        "ranges": {
+          "short": 0,
+          "medium": 0,
+          "long": 0,
+          "value": "Close"
+        },
+        "settings": {
+          "firstEdition": false
+        }
+      },
+      "effects": [],
+      "flags": {}
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "system": {
+    "health": {
+      "value": 20,
+      "min": 0,
+      "max": 20,
+      "label": "Health"
+    },
+    "hits": {
+      "value": 0,
+      "min": 0,
+      "max": 3,
+      "label": "Wounds"
+    },
+    "netHP": {
+      "value": 20,
+      "min": 0,
+      "max": 20,
+      "label": "Net HP"
+    },
+    "bleeding": {
+      "value": 0,
+      "min": 0,
+      "label": "Bleeding"
+    },
+    "biography": "<p>[C:75 1d10 DMG I:65 W:3(20)]</p>",
+    "notes": "",
+    "description": "<p>[C:75 1d10 DMG I:65 W:3(20)]</p>",
+    "xp": {
+      "value": 1,
+      "html": "",
+      "selectedSkill": ""
+    },
+    "stats": {
+      "combat": {
+        "value": 75,
+        "min": 0,
+        "max": 99,
+        "label": "Combat",
+        "rollLabel": "Combat Check",
+        "enabled": true
+      },
+      "instinct": {
+        "value": 65,
+        "min": 0,
+        "max": 99,
+        "label": "Instinct",
+        "rollLabel": "Instinct Check",
+        "enabled": true
+      },
+      "speed": {
+        "value": 10,
+        "min": 0,
+        "max": 99,
+        "label": "Speed",
+        "rollLabel": "Speed Check",
+        "enabled": false
+      },
+      "loyalty": {
+        "value": 10,
+        "min": 0,
+        "max": 99,
+        "label": "Loyalty",
+        "rollLabel": "Loyalty Check",
+        "enabled": false
+      },
+      "armor": {
+        "value": 0,
+        "mod": 0,
+        "min": 0,
+        "max": 99,
+        "damageReduction": 0,
+        "cover": "none",
+        "label": "Armor",
+        "rollLabel": "Armor Save",
+        "enabled": false
+      },
+      "sanity": {
+        "value": 10,
+        "min": 0,
+        "max": 99,
+        "label": "Sanity",
+        "rollLabel": "Sanity Save",
+        "enabled": false
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Basic NPC",
+    "displayName": 30,
+    "actorLink": true,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": null
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  }
+}

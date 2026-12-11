@@ -47,6 +47,14 @@ function main () {
     img: traits.img
   }).trimEnd())
 
+  const npc = manifest.npc
+  docs.push(substitute(templates.npc.trimEnd() + '\n', {
+    _id: npc._id,
+    name: npc.name,
+    folder: npc.folder,
+    img: npc.img
+  }).trimEnd())
+
   for (const row of manifest.random) {
     docs.push(substitute(templates.random.trimEnd() + '\n', {
       _id: row._id,

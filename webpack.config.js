@@ -16,6 +16,7 @@ const NODE_ONLY_SCRIPTS = new Set([
   'generate-macros.js',
   'sync-env-from-fvtt-config.js',
   'namer.js',
+  'npc.js',
   'status-effects.js',
   'bystanders.js',
   'table-ids.js'

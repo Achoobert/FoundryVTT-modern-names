@@ -14,6 +14,11 @@ name: Traits
 type: folder
 color: '#75844c'
 ---
+_id: rNdNpcFldr7Kq2Xm
+name: Random NPC
+type: folder
+color: '#75844c'
+---
 _id: coc7macrofixtok1
 name: Reset Token Name
 type: script
@@ -28,6 +33,14 @@ scope: global
 folder: IJVR5NrpyCCUDWtM
 img: icons/sundries/books/book-red-exclamation.webp
 command: await game.modules.get("modern-names").api.applyTraits();
+---
+_id: rNdNpcMacro4Hw9T
+name: Random NPC
+type: script
+scope: global
+folder: rNdNpcFldr7Kq2Xm
+img: icons/environment/people/commoner.webp
+command: await game.modules.get("modern-names").api.createRandomNpc();
 ---
 _id: coc7macrandmaleA
 name: Random Male Name American (Token)

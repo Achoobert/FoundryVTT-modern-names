@@ -2,10 +2,25 @@ import { TRAIT_TABLE_IDS } from './table-ids.js'
 import { tableUuid } from './namer.js'
 
 
-const NOTES_FIELD = {
+export const NOTES_FIELD = {
   CoC7: { path: 'system.biography.personalDescription.value', html: true },
   'blades-in-the-dark': { path: 'system.notes', html: false },
-  blades68: { path: 'system.notes', html: false }
+  blades68: { path: 'system.notes', html: false },
+  mosh: { path: 'system.description', html: true },
+  deltagreen: { path: 'system.notes', html: true }
+}
+
+/**
+ * Prepend traits to the system's notes field on an actor or plain actor data.
+ * @param {object} field entry from NOTES_FIELD
+ * @param {object} source Actor or actor data object
+ * @param {string} traits
+ * @returns {string} new field value
+ */
+export function withTraits (field, source, traits) {
+  const old = foundry.utils.getProperty(source, field.path) ?? ''
+  if (field.html) return `<p>${traits}</p>${old}`
+  return old ? `${traits} ${old}` : traits
 }
 
 
@@ -43,10 +58,7 @@ export async function applyTraits (tableIds = TRAIT_TABLE_IDS) {
   for (const token of tokens) {
     const traits = await drawTraits(tableIds)
     if (!traits) continue
-    const old = foundry.utils.getProperty(token.actor, field.path) ?? ''
-    const value = field.html
-      ? `<p>${traits}</p>${old}`
-      : (old ? `${traits} ${old}` : traits)
+    const value = withTraits(field, token.actor, traits)
     updates.push(token.actor.update({ [field.path]: value }))
   }
   await Promise.all(updates)
