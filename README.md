@@ -51,6 +51,8 @@ Spawn interval, max walkers, and speed are min/max ranges. Each spawn rolls a ne
 
 One click, one new NPC. The **Random NPC** macro picks a random culture and gender, rolls a name, rolls all the trait tables (personality, look, style, goal, method) into the actor's description, and makes a new actor from a basic stat block for your system.
 
+Look and style come from a **rich** or a **poor** set (200 entries each), picked at random per NPC. To pick the set yourself, select tokens and use **Random Traits (Rich)** or **Random Traits (Poor)** from the Traits folder. Plain **Random Traits** picks rich or poor at random for each token.
+
 - The actor goes in the **Random Basic NPC** actor folder (made if missing).
 - Its token is linked, and one is dropped in the middle of your current view.
 - The **Actor Namer** macros do the same with their own culture and gender when no token is selected. With tokens selected they rename them, like before.

@@ -7276,6 +7276,1630 @@ results:
   - type: text
     name: 'Zoot suit'
 ---
+name: Look (Rich)
+_id: wsabNU61F1YLV9Ji
+folder: HpCKB51M99A9zsxf
+description: 'Physical looks of wealthy people for use in various macros'
+results:
+  - type: text
+    name: 'Ageless'
+  - type: text
+    name: 'Aloof gaze'
+  - type: text
+    name: 'Aquiline nose'
+  - type: text
+    name: 'Arched brows'
+  - type: text
+    name: 'Aristocratic nose'
+  - type: text
+    name: 'Athletic'
+  - type: text
+    name: 'Baby-smooth skin'
+  - type: text
+    name: 'Balayage highlights'
+  - type: text
+    name: 'Barrel-chested'
+  - type: text
+    name: 'Big smile'
+  - type: text
+    name: 'Bleached teeth'
+  - type: text
+    name: 'Blowout hair'
+  - type: text
+    name: 'Bob haircut'
+  - type: text
+    name: 'Botox-smooth forehead'
+  - type: text
+    name: 'Braided updo'
+  - type: text
+    name: 'Broad-shouldered'
+  - type: text
+    name: 'Bronzed'
+  - type: text
+    name: 'Brushed-back hair'
+  - type: text
+    name: 'Buffed nails'
+  - type: text
+    name: 'Calm eyes'
+  - type: text
+    name: 'Carefully tousled hair'
+  - type: text
+    name: 'Cat-eye liner'
+  - type: text
+    name: 'Chestnut hair'
+  - type: text
+    name: 'Chignon'
+  - type: text
+    name: 'Chiseled'
+  - type: text
+    name: 'Clean-shaven'
+  - type: text
+    name: 'Clear skin'
+  - type: text
+    name: 'Cleft chin'
+  - type: text
+    name: 'Coiffed'
+  - type: text
+    name: 'Collagen lips'
+  - type: text
+    name: 'Contoured cheekbones'
+  - type: text
+    name: 'Cool stare'
+  - type: text
+    name: 'Crisp side part'
+  - type: text
+    name: 'Curated freckles'
+  - type: text
+    name: 'Dark-eyed'
+  - type: text
+    name: 'Delicate'
+  - type: text
+    name: 'Designer stubble'
+  - type: text
+    name: 'Dewy skin'
+  - type: text
+    name: 'Dimpled'
+  - type: text
+    name: 'Dyed auburn'
+  - type: text
+    name: 'Dyed-black hair'
+  - type: text
+    name: 'Easy smile'
+  - type: text
+    name: 'Elegant'
+  - type: text
+    name: 'Eyebrows threaded'
+  - type: text
+    name: 'Eyelash extensions'
+  - type: text
+    name: 'Face-lifted'
+  - type: text
+    name: 'Fair'
+  - type: text
+    name: 'Fake tan'
+  - type: text
+    name: 'Feathered hair'
+  - type: text
+    name: 'Fine-boned'
+  - type: text
+    name: 'Fit'
+  - type: text
+    name: 'Flawless makeup'
+  - type: text
+    name: 'Flushed from the gym'
+  - type: text
+    name: 'French manicure'
+  - type: text
+    name: 'French twist'
+  - type: text
+    name: 'Fresh haircut'
+  - type: text
+    name: 'Fresh-faced'
+  - type: text
+    name: 'Frosted tips'
+  - type: text
+    name: 'Gel nails'
+  - type: text
+    name: 'Glossy curls'
+  - type: text
+    name: 'Glowing skin'
+  - type: text
+    name: 'Golf tan'
+  - type: text
+    name: 'Graceful'
+  - type: text
+    name: 'Gray at the temples'
+  - type: text
+    name: 'Groomed beard'
+  - type: text
+    name: 'Groomed eyebrows'
+  - type: text
+    name: 'Hair extensions'
+  - type: text
+    name: 'Hair in a sleek bun'
+  - type: text
+    name: 'Hair like a shampoo ad'
+  - type: text
+    name: 'Handsome'
+  - type: text
+    name: 'Hawk nose'
+  - type: text
+    name: 'Healthy glow'
+  - type: text
+    name: 'Heavy perfume'
+  - type: text
+    name: 'Heavy-lidded'
+  - type: text
+    name: 'High cheekbones'
+  - type: text
+    name: 'Honey-blonde'
+  - type: text
+    name: 'Hourglass figure'
+  - type: text
+    name: 'Immaculate posture'
+  - type: text
+    name: 'Impressive'
+  - type: text
+    name: 'Invisible braces'
+  - type: text
+    name: 'Ivory skin'
+  - type: text
+    name: 'Jet-black hair'
+  - type: text
+    name: 'Keratin-straight hair'
+  - type: text
+    name: 'Lanky'
+  - type: text
+    name: 'Laser-smooth skin'
+  - type: text
+    name: 'Lean'
+  - type: text
+    name: 'Lean runner'
+  - type: text
+    name: 'Lifted brows'
+  - type: text
+    name: 'Lightly freckled'
+  - type: text
+    name: 'Lightly tanned'
+  - type: text
+    name: 'Lip filler'
+  - type: text
+    name: 'Long fingers'
+  - type: text
+    name: 'Long lashes'
+  - type: text
+    name: 'Long legs'
+  - type: text
+    name: 'Long neck'
+  - type: text
+    name: 'Lovely'
+  - type: text
+    name: 'Luminous'
+  - type: text
+    name: 'Manicured hands'
+  - type: text
+    name: 'Manicured mustache'
+  - type: text
+    name: 'Marathon-lean'
+  - type: text
+    name: 'Marble complexion'
+  - type: text
+    name: 'Matte lipstick'
+  - type: text
+    name: 'Model-thin'
+  - type: text
+    name: 'Muscular'
+  - type: text
+    name: 'Neat cornrows'
+  - type: text
+    name: 'Nose in the air'
+  - type: text
+    name: 'Nose job'
+  - type: text
+    name: 'Oiled beard'
+  - type: text
+    name: 'Olive-skinned'
+  - type: text
+    name: 'Pale and powdered'
+  - type: text
+    name: 'Pampered'
+  - type: text
+    name: 'Pedicured feet'
+  - type: text
+    name: 'Perfect brows'
+  - type: text
+    name: 'Perfect posture'
+  - type: text
+    name: 'Perfect teeth'
+  - type: text
+    name: 'Perfumed'
+  - type: text
+    name: 'Permed curls'
+  - type: text
+    name: 'Personal-trainer fit'
+  - type: text
+    name: 'Petite'
+  - type: text
+    name: 'Piercing eyes'
+  - type: text
+    name: 'Pilates-toned'
+  - type: text
+    name: 'Pinched nose'
+  - type: text
+    name: 'Pink-cheeked'
+  - type: text
+    name: 'Pixie cut'
+  - type: text
+    name: 'Platinum blonde'
+  - type: text
+    name: 'Plucked eyebrows'
+  - type: text
+    name: 'Plump lips'
+  - type: text
+    name: 'Polished'
+  - type: text
+    name: 'Pore-free skin'
+  - type: text
+    name: 'Precise beard line'
+  - type: text
+    name: 'Prematurely gray'
+  - type: text
+    name: 'Pressed lips'
+  - type: text
+    name: 'Professionally styled'
+  - type: text
+    name: 'Pursed lips'
+  - type: text
+    name: 'Radiant'
+  - type: text
+    name: 'Red nails'
+  - type: text
+    name: 'Regal'
+  - type: text
+    name: 'Rested-looking'
+  - type: text
+    name: 'Rosy-cheeked'
+  - type: text
+    name: 'Sailing tan'
+  - type: text
+    name: 'Salon-fresh hair'
+  - type: text
+    name: 'Salt-and-pepper hair'
+  - type: text
+    name: 'Scented with cologne'
+  - type: text
+    name: 'Sculpted arms'
+  - type: text
+    name: 'Sculpted jaw'
+  - type: text
+    name: 'Shaped beard'
+  - type: text
+    name: 'Sharp jawline'
+  - type: text
+    name: 'Shaved head'
+  - type: text
+    name: 'Shaved legs'
+  - type: text
+    name: 'Shiny hair'
+  - type: text
+    name: 'Silver fox'
+  - type: text
+    name: 'Silver-haired'
+  - type: text
+    name: 'Ski tan'
+  - type: text
+    name: 'Skin like porcelain'
+  - type: text
+    name: 'Sleek'
+  - type: text
+    name: 'Sleek bob'
+  - type: text
+    name: 'Slender'
+  - type: text
+    name: 'Slicked-back hair'
+  - type: text
+    name: 'Slim'
+  - type: text
+    name: 'Smells of cedar'
+  - type: text
+    name: 'Smells of sandalwood'
+  - type: text
+    name: 'Smoky eyes'
+  - type: text
+    name: 'Smug'
+  - type: text
+    name: 'Soft hands'
+  - type: text
+    name: 'Spa-relaxed'
+  - type: text
+    name: 'Sparkling eyes'
+  - type: text
+    name: 'Spray tan'
+  - type: text
+    name: 'Square-jawed'
+  - type: text
+    name: 'Statuesque'
+  - type: text
+    name: 'Straight-backed'
+  - type: text
+    name: 'Strong brows'
+  - type: text
+    name: 'Strong chin'
+  - type: text
+    name: 'Stylish glasses'
+  - type: text
+    name: 'Sun-kissed'
+  - type: text
+    name: 'Swimmer''s shoulders'
+  - type: text
+    name: 'Symmetrical face'
+  - type: text
+    name: 'Tall'
+  - type: text
+    name: 'Tasteful tattoo'
+  - type: text
+    name: 'Tennis tan'
+  - type: text
+    name: 'Thick glossy hair'
+  - type: text
+    name: 'Thin lips'
+  - type: text
+    name: 'Tidy'
+  - type: text
+    name: 'Tight-skinned'
+  - type: text
+    name: 'Tightly curled hair'
+  - type: text
+    name: 'Toned'
+  - type: text
+    name: 'Trim beard'
+  - type: text
+    name: 'Trim waist'
+  - type: text
+    name: 'Trimmed mustache'
+  - type: text
+    name: 'Unlined face'
+  - type: text
+    name: 'Veneers'
+  - type: text
+    name: 'Wavy hair'
+  - type: text
+    name: 'Waxed'
+  - type: text
+    name: 'Well-built'
+  - type: text
+    name: 'Well-fed'
+  - type: text
+    name: 'Well-rested'
+  - type: text
+    name: 'Whitened smile'
+  - type: text
+    name: 'Willowy'
+  - type: text
+    name: 'Windswept on purpose'
+  - type: text
+    name: 'Yoga-fit'
+  - type: text
+    name: 'Youthful'
+---
+name: Look (Poor)
+_id: nCbSQRjtWMN46Pts
+folder: HpCKB51M99A9zsxf
+description: 'Physical looks of poor people for use in various macros'
+results:
+  - type: text
+    name: 'Acne scars'
+  - type: text
+    name: 'Bad posture'
+  - type: text
+    name: 'Bad teeth'
+  - type: text
+    name: 'Baggy eyes'
+  - type: text
+    name: 'Bald spot'
+  - type: text
+    name: 'Bandaged hand'
+  - type: text
+    name: 'Barrel-chested'
+  - type: text
+    name: 'Bent fingers'
+  - type: text
+    name: 'Big hands'
+  - type: text
+    name: 'Big-boned'
+  - type: text
+    name: 'Bitten nails'
+  - type: text
+    name: 'Black eye'
+  - type: text
+    name: 'Bleach blonde'
+  - type: text
+    name: 'Blistered hands'
+  - type: text
+    name: 'Bloodshot eyes'
+  - type: text
+    name: 'Blotchy skin'
+  - type: text
+    name: 'Bony'
+  - type: text
+    name: 'Bowlegged'
+  - type: text
+    name: 'Broad-shouldered'
+  - type: text
+    name: 'Broken glasses'
+  - type: text
+    name: 'Broken nose'
+  - type: text
+    name: 'Bruised arms'
+  - type: text
+    name: 'Bruised knuckles'
+  - type: text
+    name: 'Burly'
+  - type: text
+    name: 'Burn scars'
+  - type: text
+    name: 'Buzz cut'
+  - type: text
+    name: 'Calloused hands'
+  - type: text
+    name: 'Callused feet'
+  - type: text
+    name: 'Cauliflower ear'
+  - type: text
+    name: 'Chapped lips'
+  - type: text
+    name: 'Chewed lip'
+  - type: text
+    name: 'Chipped tooth'
+  - type: text
+    name: 'Clammy'
+  - type: text
+    name: 'Cold sore'
+  - type: text
+    name: 'Cracked hands'
+  - type: text
+    name: 'Cracked heels'
+  - type: text
+    name: 'Crooked nose'
+  - type: text
+    name: 'Crooked teeth'
+  - type: text
+    name: 'Crow''s feet'
+  - type: text
+    name: 'Crusty eyes'
+  - type: text
+    name: 'Dandruff'
+  - type: text
+    name: 'Dark circles'
+  - type: text
+    name: 'Dirty face'
+  - type: text
+    name: 'Dirty fingernails'
+  - type: text
+    name: 'Drawn face'
+  - type: text
+    name: 'Dreadlocks'
+  - type: text
+    name: 'Droopy-eyed'
+  - type: text
+    name: 'Dry skin'
+  - type: text
+    name: 'Dull hair'
+  - type: text
+    name: 'Dyed at home'
+  - type: text
+    name: 'Exhausted'
+  - type: text
+    name: 'Eyepatch'
+  - type: text
+    name: 'Faded tattoos'
+  - type: text
+    name: 'Flaky scalp'
+  - type: text
+    name: 'Flat feet'
+  - type: text
+    name: 'Flushed'
+  - type: text
+    name: 'Frizzy hair'
+  - type: text
+    name: 'Frostbitten fingers'
+  - type: text
+    name: 'Gap-toothed'
+  - type: text
+    name: 'Gaunt'
+  - type: text
+    name: 'Glasses taped together'
+  - type: text
+    name: 'Gold tooth'
+  - type: text
+    name: 'Gray skin'
+  - type: text
+    name: 'Graying stubble'
+  - type: text
+    name: 'Grease-stained hands'
+  - type: text
+    name: 'Greasy hair'
+  - type: text
+    name: 'Grimy'
+  - type: text
+    name: 'Grown-out roots'
+  - type: text
+    name: 'Hacking cough'
+  - type: text
+    name: 'Hair in a rubber band'
+  - type: text
+    name: 'Hairnet marks'
+  - type: text
+    name: 'Hand-me-down glasses'
+  - type: text
+    name: 'Hard-faced'
+  - type: text
+    name: 'Heavy-browed'
+  - type: text
+    name: 'Hollow cheeks'
+  - type: text
+    name: 'Hollow-eyed'
+  - type: text
+    name: 'Home haircut'
+  - type: text
+    name: 'Homemade tattoo'
+  - type: text
+    name: 'Hunched'
+  - type: text
+    name: 'Ingrown beard'
+  - type: text
+    name: 'Jailhouse tattoo'
+  - type: text
+    name: 'Jaundiced'
+  - type: text
+    name: 'Knife scar'
+  - type: text
+    name: 'Knobby knuckles'
+  - type: text
+    name: 'Knock-kneed'
+  - type: text
+    name: 'Lanky'
+  - type: text
+    name: 'Lean and hungry'
+  - type: text
+    name: 'Leathery skin'
+  - type: text
+    name: 'Limping'
+  - type: text
+    name: 'Liver spots'
+  - type: text
+    name: 'Long dirty nails'
+  - type: text
+    name: 'Lopsided haircut'
+  - type: text
+    name: 'Malnourished'
+  - type: text
+    name: 'Mangy beard'
+  - type: text
+    name: 'Matted hair'
+  - type: text
+    name: 'Messy beard'
+  - type: text
+    name: 'Messy bun'
+  - type: text
+    name: 'Mismatched eyes'
+  - type: text
+    name: 'Missing finger'
+  - type: text
+    name: 'Missing teeth'
+  - type: text
+    name: 'Mullet'
+  - type: text
+    name: 'Muscle from hard work'
+  - type: text
+    name: 'Nicotine-stained fingers'
+  - type: text
+    name: 'Nicotine-stained teeth'
+  - type: text
+    name: 'Nose ring'
+  - type: text
+    name: 'Oily skin'
+  - type: text
+    name: 'Old acne'
+  - type: text
+    name: 'Old bruise'
+  - type: text
+    name: 'Old cast'
+  - type: text
+    name: 'Overgrown eyebrows'
+  - type: text
+    name: 'Paint-flecked hands'
+  - type: text
+    name: 'Pale'
+  - type: text
+    name: 'Pale and thin'
+  - type: text
+    name: 'Patchy beard'
+  - type: text
+    name: 'Peeling nails'
+  - type: text
+    name: 'Peeling sunburn'
+  - type: text
+    name: 'Pierced eyebrow'
+  - type: text
+    name: 'Pinched face'
+  - type: text
+    name: 'Pinched nose'
+  - type: text
+    name: 'Pockmarked'
+  - type: text
+    name: 'Ponytail'
+  - type: text
+    name: 'Pot-bellied'
+  - type: text
+    name: 'Prematurely gray'
+  - type: text
+    name: 'Prison pallor'
+  - type: text
+    name: 'Puffy face'
+  - type: text
+    name: 'Rashy'
+  - type: text
+    name: 'Rat-tail haircut'
+  - type: text
+    name: 'Raw knuckles'
+  - type: text
+    name: 'Receding gums'
+  - type: text
+    name: 'Receding hairline'
+  - type: text
+    name: 'Red nose'
+  - type: text
+    name: 'Rotten tooth'
+  - type: text
+    name: 'Rough'
+  - type: text
+    name: 'Rough hands'
+  - type: text
+    name: 'Ruddy'
+  - type: text
+    name: 'Runny nose'
+  - type: text
+    name: 'Sagging skin'
+  - type: text
+    name: 'Scabby knees'
+  - type: text
+    name: 'Scarred'
+  - type: text
+    name: 'Scraped chin'
+  - type: text
+    name: 'Scruffy'
+  - type: text
+    name: 'Self-cut bangs'
+  - type: text
+    name: 'Shaggy hair'
+  - type: text
+    name: 'Shaky hands'
+  - type: text
+    name: 'Sharp elbows'
+  - type: text
+    name: 'Shaved head'
+  - type: text
+    name: 'Shifty'
+  - type: text
+    name: 'Short'
+  - type: text
+    name: 'Sickly'
+  - type: text
+    name: 'Skinny'
+  - type: text
+    name: 'Slouching'
+  - type: text
+    name: 'Smells of cigarettes'
+  - type: text
+    name: 'Smells of sweat'
+  - type: text
+    name: 'Smells of wet dog'
+  - type: text
+    name: 'Smudged makeup'
+  - type: text
+    name: 'Snaggletooth'
+  - type: text
+    name: 'Soot-smudged'
+  - type: text
+    name: 'Sores on lips'
+  - type: text
+    name: 'Split ends'
+  - type: text
+    name: 'Split lip'
+  - type: text
+    name: 'Squinting'
+  - type: text
+    name: 'Stained teeth'
+  - type: text
+    name: 'Stiff back'
+  - type: text
+    name: 'Stitches'
+  - type: text
+    name: 'Stocky'
+  - type: text
+    name: 'Stooped'
+  - type: text
+    name: 'Stretch marks'
+  - type: text
+    name: 'Stringy hair'
+  - type: text
+    name: 'Stubble'
+  - type: text
+    name: 'Sun-cracked lips'
+  - type: text
+    name: 'Sunburned'
+  - type: text
+    name: 'Sunburnt neck'
+  - type: text
+    name: 'Sweaty'
+  - type: text
+    name: 'Swollen ankles'
+  - type: text
+    name: 'Tangled hair'
+  - type: text
+    name: 'Tattooed knuckles'
+  - type: text
+    name: 'Teardrop tattoo'
+  - type: text
+    name: 'Thick neck'
+  - type: text
+    name: 'Thinning hair'
+  - type: text
+    name: 'Tired eyes'
+  - type: text
+    name: 'Tobacco-yellow mustache'
+  - type: text
+    name: 'Toothless'
+  - type: text
+    name: 'Tough'
+  - type: text
+    name: 'Tremor'
+  - type: text
+    name: 'Twitchy'
+  - type: text
+    name: 'Unibrow'
+  - type: text
+    name: 'Unkempt hair'
+  - type: text
+    name: 'Unshaven'
+  - type: text
+    name: 'Unwashed'
+  - type: text
+    name: 'Varicose veins'
+  - type: text
+    name: 'Wart on nose'
+  - type: text
+    name: 'Weary'
+  - type: text
+    name: 'Weathered'
+  - type: text
+    name: 'Wheezing'
+  - type: text
+    name: 'Wild-eyed'
+  - type: text
+    name: 'Windburned'
+  - type: text
+    name: 'Wiry'
+  - type: text
+    name: 'Work-hardened'
+  - type: text
+    name: 'Wrinkled'
+  - type: text
+    name: 'Yellowed nails'
+---
+name: Style (Rich)
+_id: fTQevJJm8xCK4kJ5
+folder: HpCKB51M99A9zsxf
+description: 'Clothing styles of wealthy people for use in various macros'
+results:
+  - type: text
+    name: 'A-line dress'
+  - type: text
+    name: 'Alligator boots'
+  - type: text
+    name: 'Alpaca scarf'
+  - type: text
+    name: 'Anklet with charms'
+  - type: text
+    name: 'Ascot'
+  - type: text
+    name: 'Ball gown'
+  - type: text
+    name: 'Bangle bracelets'
+  - type: text
+    name: 'Beaded clutch'
+  - type: text
+    name: 'Belted camel coat'
+  - type: text
+    name: 'Bespoke suit'
+  - type: text
+    name: 'Blazer with crest'
+  - type: text
+    name: 'Boat shoes'
+  - type: text
+    name: 'Boater hat'
+  - type: text
+    name: 'Bolo tie'
+  - type: text
+    name: 'Boucle jacket'
+  - type: text
+    name: 'Bow tie'
+  - type: text
+    name: 'Bridle leather belt'
+  - type: text
+    name: 'Brocade vest'
+  - type: text
+    name: 'Cable-knit sweater'
+  - type: text
+    name: 'Camel-hair coat'
+  - type: text
+    name: 'Cape'
+  - type: text
+    name: 'Cashmere beanie'
+  - type: text
+    name: 'Cashmere coat'
+  - type: text
+    name: 'Cashmere sweater'
+  - type: text
+    name: 'Cashmere turtleneck'
+  - type: text
+    name: 'Cat-eye sunglasses'
+  - type: text
+    name: 'Charm bracelet'
+  - type: text
+    name: 'Chelsea boots'
+  - type: text
+    name: 'Chesterfield coat'
+  - type: text
+    name: 'Chiffon blouse'
+  - type: text
+    name: 'Chunky gold earrings'
+  - type: text
+    name: 'Clutch purse'
+  - type: text
+    name: 'Cocktail dress'
+  - type: text
+    name: 'Cocktail ring'
+  - type: text
+    name: 'Collar stays'
+  - type: text
+    name: 'Cotton chinos'
+  - type: text
+    name: 'Couture dress'
+  - type: text
+    name: 'Cravat'
+  - type: text
+    name: 'Crisp white shirt'
+  - type: text
+    name: 'Croc-skin wallet'
+  - type: text
+    name: 'Cropped blazer'
+  - type: text
+    name: 'Cufflinks'
+  - type: text
+    name: 'Cummerbund'
+  - type: text
+    name: 'Custom kimono'
+  - type: text
+    name: 'Custom sneakers'
+  - type: text
+    name: 'Dark suit'
+  - type: text
+    name: 'Designer handbag'
+  - type: text
+    name: 'Designer jeans'
+  - type: text
+    name: 'Designer sunglasses'
+  - type: text
+    name: 'Diamond earrings'
+  - type: text
+    name: 'Diamond ring'
+  - type: text
+    name: 'Diamond tennis bracelet'
+  - type: text
+    name: 'Dinner jacket'
+  - type: text
+    name: 'Double-breasted suit'
+  - type: text
+    name: 'Driving gloves'
+  - type: text
+    name: 'Driving loafers'
+  - type: text
+    name: 'Duffle coat'
+  - type: text
+    name: 'Embroidered slippers'
+  - type: text
+    name: 'Emerald cufflinks'
+  - type: text
+    name: 'Emerald necklace'
+  - type: text
+    name: 'Equestrian-print scarf'
+  - type: text
+    name: 'Evening dress'
+  - type: text
+    name: 'Evening gloves'
+  - type: text
+    name: 'Feathered hat'
+  - type: text
+    name: 'Fedora'
+  - type: text
+    name: 'Fitted sheath dress'
+  - type: text
+    name: 'Floor-length coat'
+  - type: text
+    name: 'Fur coat'
+  - type: text
+    name: 'Fur stole'
+  - type: text
+    name: 'Gold bangles'
+  - type: text
+    name: 'Gold chain'
+  - type: text
+    name: 'Gold hoop earrings'
+  - type: text
+    name: 'Gold watch'
+  - type: text
+    name: 'Gold-rimmed glasses'
+  - type: text
+    name: 'Golf polo'
+  - type: text
+    name: 'Gown with a train'
+  - type: text
+    name: 'Hacking jacket'
+  - type: text
+    name: 'Hand-stitched shoes'
+  - type: text
+    name: 'Handmade boots'
+  - type: text
+    name: 'Headband with pearls'
+  - type: text
+    name: 'Heirloom brooch'
+  - type: text
+    name: 'Horse-riding boots'
+  - type: text
+    name: 'Italian suit'
+  - type: text
+    name: 'Jade bracelet'
+  - type: text
+    name: 'Jeweled hairpin'
+  - type: text
+    name: 'Jodhpurs'
+  - type: text
+    name: 'Kashmir shawl'
+  - type: text
+    name: 'Kente cloth robe'
+  - type: text
+    name: 'Kid gloves'
+  - type: text
+    name: 'Lace gloves'
+  - type: text
+    name: 'Lambskin jacket'
+  - type: text
+    name: 'Leather briefcase'
+  - type: text
+    name: 'Leather gloves'
+  - type: text
+    name: 'Leather tote'
+  - type: text
+    name: 'Leather trench'
+  - type: text
+    name: 'Linen suit'
+  - type: text
+    name: 'Linen trousers'
+  - type: text
+    name: 'Little black dress'
+  - type: text
+    name: 'Loafers without socks'
+  - type: text
+    name: 'Logo belt'
+  - type: text
+    name: 'Luxury sneakers'
+  - type: text
+    name: 'Luxury tracksuit'
+  - type: text
+    name: 'Mandarin-collar suit'
+  - type: text
+    name: 'Merino cardigan'
+  - type: text
+    name: 'Mink hat'
+  - type: text
+    name: 'Monocle'
+  - type: text
+    name: 'Monogrammed shirt'
+  - type: text
+    name: 'Mother-of-pearl buttons'
+  - type: text
+    name: 'Navy blazer'
+  - type: text
+    name: 'Necklace of gold coins'
+  - type: text
+    name: 'Nehru suit'
+  - type: text
+    name: 'Off-the-shoulder gown'
+  - type: text
+    name: 'Opera cape'
+  - type: text
+    name: 'Opera gloves'
+  - type: text
+    name: 'Organza blouse'
+  - type: text
+    name: 'Ostrich-leather boots'
+  - type: text
+    name: 'Oversized sunglasses'
+  - type: text
+    name: 'Oxford shoes'
+  - type: text
+    name: 'Palazzo pants'
+  - type: text
+    name: 'Panama hat'
+  - type: text
+    name: 'Patent leather shoes'
+  - type: text
+    name: 'Peacoat'
+  - type: text
+    name: 'Pearl earrings'
+  - type: text
+    name: 'Pearl necklace'
+  - type: text
+    name: 'Pencil skirt'
+  - type: text
+    name: 'Pillbox hat'
+  - type: text
+    name: 'Pinstripe suit'
+  - type: text
+    name: 'Platinum ring'
+  - type: text
+    name: 'Pleated trousers'
+  - type: text
+    name: 'Pocket square'
+  - type: text
+    name: 'Pocket watch'
+  - type: text
+    name: 'Polo shirt'
+  - type: text
+    name: 'Polo sweater over shoulders'
+  - type: text
+    name: 'Power suit'
+  - type: text
+    name: 'Quarter-zip sweater'
+  - type: text
+    name: 'Raw denim'
+  - type: text
+    name: 'Red-soled heels'
+  - type: text
+    name: 'Riding boots'
+  - type: text
+    name: 'Riding jacket'
+  - type: text
+    name: 'Ruby brooch'
+  - type: text
+    name: 'Ruffled shirt'
+  - type: text
+    name: 'Sable coat'
+  - type: text
+    name: 'Sapphire ring'
+  - type: text
+    name: 'Satin gown'
+  - type: text
+    name: 'Satin slip dress'
+  - type: text
+    name: 'Seersucker suit'
+  - type: text
+    name: 'Sharp suit'
+  - type: text
+    name: 'Shearling jacket'
+  - type: text
+    name: 'Sheepskin coat'
+  - type: text
+    name: 'Signet ring'
+  - type: text
+    name: 'Silk blouse'
+  - type: text
+    name: 'Silk bow blouse'
+  - type: text
+    name: 'Silk cheongsam'
+  - type: text
+    name: 'Silk headscarf'
+  - type: text
+    name: 'Silk kimono'
+  - type: text
+    name: 'Silk pajamas'
+  - type: text
+    name: 'Silk sari'
+  - type: text
+    name: 'Silk sarong'
+  - type: text
+    name: 'Silk scarf'
+  - type: text
+    name: 'Silk tie'
+  - type: text
+    name: 'Silver cufflinks'
+  - type: text
+    name: 'Ski jacket'
+  - type: text
+    name: 'Slim-fit suit'
+  - type: text
+    name: 'Smoking jacket'
+  - type: text
+    name: 'Spats'
+  - type: text
+    name: 'Sport watch'
+  - type: text
+    name: 'Sports coat'
+  - type: text
+    name: 'Stiletto heels'
+  - type: text
+    name: 'Suede bomber jacket'
+  - type: text
+    name: 'Suede loafers'
+  - type: text
+    name: 'Sweater-vest'
+  - type: text
+    name: 'Swiss watch'
+  - type: text
+    name: 'Taffeta dress'
+  - type: text
+    name: 'Tailored coat'
+  - type: text
+    name: 'Tailored jumpsuit'
+  - type: text
+    name: 'Tailored shirt'
+  - type: text
+    name: 'Tennis whites'
+  - type: text
+    name: 'Thobe in white silk'
+  - type: text
+    name: 'Three-piece suit'
+  - type: text
+    name: 'Tiara'
+  - type: text
+    name: 'Tie clip'
+  - type: text
+    name: 'Top hat'
+  - type: text
+    name: 'Trench coat'
+  - type: text
+    name: 'Turtleneck under blazer'
+  - type: text
+    name: 'Tuxedo'
+  - type: text
+    name: 'Tweed cap'
+  - type: text
+    name: 'Tweed jacket'
+  - type: text
+    name: 'Two-tone shoes'
+  - type: text
+    name: 'Velvet blazer'
+  - type: text
+    name: 'Velvet slippers'
+  - type: text
+    name: 'Velvet suit'
+  - type: text
+    name: 'Vicuna coat'
+  - type: text
+    name: 'Vintage watch'
+  - type: text
+    name: 'Waistcoat'
+  - type: text
+    name: 'White dinner jacket'
+  - type: text
+    name: 'Wide-brim hat'
+  - type: text
+    name: 'Wingtip shoes'
+  - type: text
+    name: 'Wool overcoat'
+  - type: text
+    name: 'Wrap dress'
+  - type: text
+    name: 'Yacht shoes'
+---
+name: Style (Poor)
+_id: Erp8U0zS4tkyd3wI
+folder: HpCKB51M99A9zsxf
+description: 'Clothing styles of poor people for use in various macros'
+results:
+  - type: text
+    name: 'Apron'
+  - type: text
+    name: 'Army jacket'
+  - type: text
+    name: 'Baggy jeans'
+  - type: text
+    name: 'Baggy sweater'
+  - type: text
+    name: 'Band T-shirt'
+  - type: text
+    name: 'Bandana'
+  - type: text
+    name: 'Baseball cap'
+  - type: text
+    name: 'Bathrobe'
+  - type: text
+    name: 'Beanie'
+  - type: text
+    name: 'Belt held with string'
+  - type: text
+    name: 'Bike messenger bag'
+  - type: text
+    name: 'Bike shorts'
+  - type: text
+    name: 'Blanket as a shawl'
+  - type: text
+    name: 'Bleach-spotted jeans'
+  - type: text
+    name: 'Bomber jacket'
+  - type: text
+    name: 'Borrowed coat'
+  - type: text
+    name: 'Bowling shirt'
+  - type: text
+    name: 'Boxy blazer'
+  - type: text
+    name: 'Broken-strap sandals'
+  - type: text
+    name: 'Bucket hat'
+  - type: text
+    name: 'Burlap sack bag'
+  - type: text
+    name: 'Bus driver uniform'
+  - type: text
+    name: 'Camo pants'
+  - type: text
+    name: 'Canvas sneakers'
+  - type: text
+    name: 'Cardigan with holes'
+  - type: text
+    name: 'Cargo pants'
+  - type: text
+    name: 'Cargo shorts'
+  - type: text
+    name: 'Charity shop dress'
+  - type: text
+    name: 'Cheap suit'
+  - type: text
+    name: 'Cheap sunglasses'
+  - type: text
+    name: 'Cheap watch'
+  - type: text
+    name: 'Church-sale coat'
+  - type: text
+    name: 'Clip-on tie'
+  - type: text
+    name: 'Corduroy jacket, bald'
+  - type: text
+    name: 'Coveralls'
+  - type: text
+    name: 'Cowboy boots, scuffed'
+  - type: text
+    name: 'Cracked phone in pocket'
+  - type: text
+    name: 'Crocs'
+  - type: text
+    name: 'Cut-off jeans'
+  - type: text
+    name: 'Cut-off shirt'
+  - type: text
+    name: 'Delivery jacket'
+  - type: text
+    name: 'Denim jacket'
+  - type: text
+    name: 'Denim overalls'
+  - type: text
+    name: 'Denim vest with patches'
+  - type: text
+    name: 'Dirty white sneakers'
+  - type: text
+    name: 'Dollar-store flip-flops'
+  - type: text
+    name: 'Dress shoes with holes'
+  - type: text
+    name: 'Dress two sizes too big'
+  - type: text
+    name: 'Duct-taped boots'
+  - type: text
+    name: 'Duffel bag'
+  - type: text
+    name: 'Faded band hoodie'
+  - type: text
+    name: 'Faded floral dress'
+  - type: text
+    name: 'Faded jeans'
+  - type: text
+    name: 'Fake fur collar'
+  - type: text
+    name: 'Fake gold chain'
+  - type: text
+    name: 'Fake leather jacket'
+  - type: text
+    name: 'Fanny pack'
+  - type: text
+    name: 'Fast-food uniform'
+  - type: text
+    name: 'Faux pearls'
+  - type: text
+    name: 'Fingerless gloves'
+  - type: text
+    name: 'Flannel shirt'
+  - type: text
+    name: 'Fleece vest'
+  - type: text
+    name: 'Flip-flops'
+  - type: text
+    name: 'Frayed collar'
+  - type: text
+    name: 'Free promo T-shirt'
+  - type: text
+    name: 'Garbage bag poncho'
+  - type: text
+    name: 'Garden clogs'
+  - type: text
+    name: 'Gas station uniform'
+  - type: text
+    name: 'Grocery bag purse'
+  - type: text
+    name: 'Gym shorts'
+  - type: text
+    name: 'Hairnet'
+  - type: text
+    name: 'Hand-knit sweater'
+  - type: text
+    name: 'Hand-me-down dress'
+  - type: text
+    name: 'Hand-me-down suit'
+  - type: text
+    name: 'Hand-sewn skirt'
+  - type: text
+    name: 'Hard hat'
+  - type: text
+    name: 'Hawaiian shirt'
+  - type: text
+    name: 'Headscarf'
+  - type: text
+    name: 'Heavy coat'
+  - type: text
+    name: 'Hi-vis vest'
+  - type: text
+    name: 'Hoodie'
+  - type: text
+    name: 'Hospital bracelet'
+  - type: text
+    name: 'Hospital scrubs'
+  - type: text
+    name: 'House slippers'
+  - type: text
+    name: 'Housecoat'
+  - type: text
+    name: 'Ill-fitting dress'
+  - type: text
+    name: 'Janitor uniform'
+  - type: text
+    name: 'Jean shorts'
+  - type: text
+    name: 'Jeans with holes'
+  - type: text
+    name: 'Jersey of a local team'
+  - type: text
+    name: 'Jogging pants'
+  - type: text
+    name: 'Jumpsuit'
+  - type: text
+    name: 'Kitchen whites'
+  - type: text
+    name: 'Knee pads'
+  - type: text
+    name: 'Knit cap'
+  - type: text
+    name: 'Knockoff handbag'
+  - type: text
+    name: 'Knockoff sneakers'
+  - type: text
+    name: 'Lanyard with keys'
+  - type: text
+    name: 'Leather jacket, cracked'
+  - type: text
+    name: 'Leggings with holes'
+  - type: text
+    name: 'Loose belt'
+  - type: text
+    name: 'Lunch-lady smock'
+  - type: text
+    name: 'Mall-cop uniform'
+  - type: text
+    name: 'Mechanic overalls'
+  - type: text
+    name: 'Mended coat'
+  - type: text
+    name: 'Mesh shorts'
+  - type: text
+    name: 'Military surplus jacket'
+  - type: text
+    name: 'Mismatched gloves'
+  - type: text
+    name: 'Mismatched socks'
+  - type: text
+    name: 'Moon boots, cracked'
+  - type: text
+    name: 'Moth-eaten sweater'
+  - type: text
+    name: 'Muddy boots'
+  - type: text
+    name: 'Muscle shirt'
+  - type: text
+    name: 'Nametag on shirt'
+  - type: text
+    name: 'Old army boots'
+  - type: text
+    name: 'Old letter jacket'
+  - type: text
+    name: 'Old prom suit'
+  - type: text
+    name: 'Old suit'
+  - type: text
+    name: 'Overalls'
+  - type: text
+    name: 'Oversized T-shirt'
+  - type: text
+    name: 'Paint-stained jeans'
+  - type: text
+    name: 'Pajama pants in public'
+  - type: text
+    name: 'Parka with torn lining'
+  - type: text
+    name: 'Patched elbows'
+  - type: text
+    name: 'Patched jeans'
+  - type: text
+    name: 'Peacoat, threadbare'
+  - type: text
+    name: 'Pilled fleece'
+  - type: text
+    name: 'Plaid shirt'
+  - type: text
+    name: 'Plastic bangles'
+  - type: text
+    name: 'Plastic rain poncho'
+  - type: text
+    name: 'Plastic rosary'
+  - type: text
+    name: 'Plastic sandals'
+  - type: text
+    name: 'Polyester blouse'
+  - type: text
+    name: 'Polyester slacks'
+  - type: text
+    name: 'Poncho'
+  - type: text
+    name: 'Puffer jacket with tape'
+  - type: text
+    name: 'Pullover with logo'
+  - type: text
+    name: 'Rain boots'
+  - type: text
+    name: 'Raincoat'
+  - type: text
+    name: 'Rope belt'
+  - type: text
+    name: 'Rubber boots'
+  - type: text
+    name: 'Ruined loafers'
+  - type: text
+    name: 'Safety boots'
+  - type: text
+    name: 'Sagging jeans'
+  - type: text
+    name: 'School uniform, faded'
+  - type: text
+    name: 'Scrubs'
+  - type: text
+    name: 'Secondhand prom dress'
+  - type: text
+    name: 'Security guard uniform'
+  - type: text
+    name: 'Shapeless dress'
+  - type: text
+    name: 'Shiny old suit'
+  - type: text
+    name: 'Shirt with a button missing'
+  - type: text
+    name: 'Shirt with sweat stains'
+  - type: text
+    name: 'Shower sandals'
+  - type: text
+    name: 'Shrunken sweater'
+  - type: text
+    name: 'Ski cap'
+  - type: text
+    name: 'Slippers outside'
+  - type: text
+    name: 'Snapback cap'
+  - type: text
+    name: 'Socks with sandals'
+  - type: text
+    name: 'Sports jersey'
+  - type: text
+    name: 'Stained apron'
+  - type: text
+    name: 'Stained hoodie'
+  - type: text
+    name: 'Stained tank top'
+  - type: text
+    name: 'Steel-toe boots'
+  - type: text
+    name: 'Stretched-out sweater'
+  - type: text
+    name: 'Sun-faded cap'
+  - type: text
+    name: 'Surplus parka'
+  - type: text
+    name: 'Sweat-stained hat'
+  - type: text
+    name: 'Sweatpants'
+  - type: text
+    name: 'Sweatshirt'
+  - type: text
+    name: 'Tank top'
+  - type: text
+    name: 'Tattered scarf'
+  - type: text
+    name: 'Thermal undershirt'
+  - type: text
+    name: 'Thin cotton jacket'
+  - type: text
+    name: 'Thrift-store blazer'
+  - type: text
+    name: 'Thrift-store jacket'
+  - type: text
+    name: 'Tie-dye shirt'
+  - type: text
+    name: 'Too-short pants'
+  - type: text
+    name: 'Torn jacket'
+  - type: text
+    name: 'Torn stockings'
+  - type: text
+    name: 'Tracksuit'
+  - type: text
+    name: 'Trucker hat'
+  - type: text
+    name: 'Tube socks'
+  - type: text
+    name: 'Turtleneck with stains'
+  - type: text
+    name: 'Undershirt'
+  - type: text
+    name: 'Uniform polo'
+  - type: text
+    name: 'Union T-shirt'
+  - type: text
+    name: 'Unraveling sweater'
+  - type: text
+    name: 'Velour tracksuit'
+  - type: text
+    name: 'Visor cap'
+  - type: text
+    name: 'Waitress dress'
+  - type: text
+    name: 'Warehouse vest'
+  - type: text
+    name: 'Windbreaker'
+  - type: text
+    name: 'Wool cap'
+  - type: text
+    name: 'Work gloves'
+  - type: text
+    name: 'Work pants'
+  - type: text
+    name: 'Work shirt with name patch'
+  - type: text
+    name: 'Workwear'
+  - type: text
+    name: 'Worn-out sneakers'
+  - type: text
+    name: 'Wrinkled shirt'
+  - type: text
+    name: 'Yellowed undershirt'
+---
 name: Goal
 _id: jxmdtbzo5flZFS2Y
 folder: HpCKB51M99A9zsxf

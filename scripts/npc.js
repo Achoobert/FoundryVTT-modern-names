@@ -36,10 +36,10 @@ async function placeToken (actor) {
  * Create a linked NPC actor from this system's basic template, with a rolled
  * name and trait description, in the "Random Basic NPC" folder. Also drops a
  * token at the center of the current view.
- * @param {{culture: string, gender: 'male'|'female', placeOnScene?: boolean, render?: boolean}} options
+ * @param {{culture: string, gender: 'male'|'female', wealth?: 'rich'|'poor', placeOnScene?: boolean, render?: boolean}} options
  * @returns {Promise<Actor|null>}
  */
-export async function createBasicNpc ({ culture, gender, placeOnScene = true, render = true }) {
+export async function createBasicNpc ({ culture, gender, wealth, placeOnScene = true, render = true }) {
   const template = NPC_TEMPLATES[game.system.id]
   if (!template) {
     ui.notifications.warn(`Random NPC is not supported for system: ${game.system.id}`)
@@ -47,7 +47,7 @@ export async function createBasicNpc ({ culture, gender, placeOnScene = true, re
   }
   const name = await drawFullName(culture, gender)
   if (!name) return null
-  const traits = await drawTraits()
+  const traits = await drawTraits({ wealth })
   if (!traits) return null
 
   const folder = await ensureNpcFolder()
@@ -67,7 +67,8 @@ export async function createBasicNpc ({ culture, gender, placeOnScene = true, re
 }
 
 /**
- * Random culture (even odds), random gender, all trait tables.
+ * Random culture (even odds), random gender, all trait tables (rich or poor
+ * look/style at random unless options.wealth is set).
  * @param {object} [options] passed to createBasicNpc
  */
 export async function createRandomNpc (options = {}) {

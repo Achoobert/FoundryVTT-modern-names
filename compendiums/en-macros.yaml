@@ -32,7 +32,23 @@ type: script
 scope: global
 folder: IJVR5NrpyCCUDWtM
 img: icons/sundries/books/book-red-exclamation.webp
-command: await game.modules.get("modern-names").api.applyTraits();
+command: 'await game.modules.get("modern-names").api.applyTraits();'
+---
+_id: 266Sfv7ZY2ecXK5b
+name: Random Traits (Rich)
+type: script
+scope: global
+folder: IJVR5NrpyCCUDWtM
+img: icons/commodities/currency/coins-plain-stack-gold.webp
+command: 'await game.modules.get("modern-names").api.applyTraits({ wealth: "rich" });'
+---
+_id: pOIlh6lRZp482as2
+name: Random Traits (Poor)
+type: script
+scope: global
+folder: IJVR5NrpyCCUDWtM
+img: icons/commodities/currency/coins-assorted-mix-copper.webp
+command: 'await game.modules.get("modern-names").api.applyTraits({ wealth: "poor" });'
 ---
 _id: rNdNpcMacro4Hw9T
 name: Random NPC

@@ -72,12 +72,29 @@ export const MODULE_ID = 'modern-names'
 export const COMPENDIUM_PACK = 'en-roll-tables'
 
 
-export const TRAIT_TABLE_IDS = [
+const PERSONALITY_TABLE_IDS = [
   '5Bl9rIcDVYK6GhIp',
   'dahuMEmAVTq9uVeX',
-  '9mdeofNXuBKWd2sV',
-  '54l3EWfQe0lyXwH9',
-  'Qr62AKxmnjbWaUus',
+  '9mdeofNXuBKWd2sV'
+]
+
+const GOAL_METHOD_TABLE_IDS = [
   'jxmdtbzo5flZFS2Y',
   'uEhjEaUCxreG3UGk'
 ]
+
+export const WEALTH_TABLE_IDS = {
+  rich: { look: 'wsabNU61F1YLV9Ji', style: 'fTQevJJm8xCK4kJ5' },
+  poor: { look: 'nCbSQRjtWMN46Pts', style: 'Erp8U0zS4tkyd3wI' }
+}
+
+/**
+ * Trait tables to draw, in order: personality, look, style, goal, method.
+ * @param {'rich'|'poor'} [wealth] picks rich or poor look/style; random when unset
+ * @returns {string[]}
+ */
+export function traitTableIds (wealth) {
+  const keys = Object.keys(WEALTH_TABLE_IDS)
+  const pick = WEALTH_TABLE_IDS[wealth] ?? WEALTH_TABLE_IDS[keys[Math.floor(Math.random() * keys.length)]]
+  return [...PERSONALITY_TABLE_IDS, pick.look, pick.style, ...GOAL_METHOD_TABLE_IDS]
+}

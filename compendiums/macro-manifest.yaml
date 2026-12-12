@@ -19,11 +19,22 @@ reset:
   name: Reset Token Name
   img: icons/sundries/flags/banner-yellow.webp
 
+# wealth: rich | poor picks that Look/Style set; leave it out to pick at random
 traits:
-  _id: mMyR79KO4vDTg8x3
-  name: Random Traits
-  folder: IJVR5NrpyCCUDWtM
-  img: icons/sundries/books/book-red-exclamation.webp
+  - _id: mMyR79KO4vDTg8x3
+    name: Random Traits
+    folder: IJVR5NrpyCCUDWtM
+    img: icons/sundries/books/book-red-exclamation.webp
+  - _id: 266Sfv7ZY2ecXK5b
+    name: Random Traits (Rich)
+    wealth: rich
+    folder: IJVR5NrpyCCUDWtM
+    img: icons/commodities/currency/coins-plain-stack-gold.webp
+  - _id: pOIlh6lRZp482as2
+    name: Random Traits (Poor)
+    wealth: poor
+    folder: IJVR5NrpyCCUDWtM
+    img: icons/commodities/currency/coins-assorted-mix-copper.webp
 
 npc:
   _id: rNdNpcMacro4Hw9T

@@ -1,4 +1,4 @@
-import { TRAIT_TABLE_IDS } from './table-ids.js'
+import { traitTableIds } from './table-ids.js'
 import { tableUuid } from './namer.js'
 
 
@@ -24,7 +24,13 @@ export function withTraits (field, source, traits) {
 }
 
 
-export async function drawTraits (tableIds = TRAIT_TABLE_IDS) {
+/**
+ * Draw one result from each trait table.
+ * @param {{wealth?: 'rich'|'poor'}} [options] look/style set; random when unset
+ * @returns {Promise<string|null>}
+ */
+export async function drawTraits ({ wealth } = {}) {
+  const tableIds = traitTableIds(wealth)
   const tables = await Promise.all(tableIds.map(id => fromUuid(tableUuid(id))))
   if (tables.some(table => !table)) {
     ui.notifications.error('Compendium table not found!')
@@ -37,13 +43,18 @@ export async function drawTraits (tableIds = TRAIT_TABLE_IDS) {
     if (!draw.results.length) return null
     const result = draw.results[0].name
     if (table.name.startsWith('Personality trait')) traits.push(result)
-    else labeled.push(`${table.name}: ${result}`)
+    else labeled.push(`${table.name.replace(/\s*\(.*\)$/, '')}: ${result}`)
   }
   return [traits.join(', '), ...labeled].filter(Boolean).join('. ') + '.'
 }
 
 
-export async function applyTraits (tableIds = TRAIT_TABLE_IDS) {
+/**
+ * Add traits to the actors of the selected tokens. Each token rolls its own
+ * rich/poor set unless wealth is given.
+ * @param {{wealth?: 'rich'|'poor'}} [options]
+ */
+export async function applyTraits ({ wealth } = {}) {
   const field = NOTES_FIELD[game.system.id]
   if (!field) {
     ui.notifications.warn(`Traits are not supported for system: ${game.system.id}`)
@@ -56,7 +67,7 @@ export async function applyTraits (tableIds = TRAIT_TABLE_IDS) {
   }
   const updates = []
   for (const token of tokens) {
-    const traits = await drawTraits(tableIds)
+    const traits = await drawTraits({ wealth })
     if (!traits) continue
     const value = withTraits(field, token.actor, traits)
     updates.push(token.actor.update({ [field.path]: value }))

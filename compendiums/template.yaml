@@ -21,7 +21,7 @@ traits: |
   scope: global
   folder: {{folder}}
   img: {{img}}
-  command: await game.modules.get("modern-names").api.applyTraits();
+  command: 'await game.modules.get("modern-names").api.applyTraits({{args}});'
 
 npc: |
   _id: {{_id}}

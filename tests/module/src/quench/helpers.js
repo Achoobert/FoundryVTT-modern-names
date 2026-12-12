@@ -22,6 +22,18 @@ export const CHARACTER_TABLES = {
   Method: 'uEhjEaUCxreG3UGk'
 }
 
+export const WEALTH_TABLES = {
+  'Look (Rich)': 'wsabNU61F1YLV9Ji',
+  'Look (Poor)': 'nCbSQRjtWMN46Pts',
+  'Style (Rich)': 'fTQevJJm8xCK4kJ5',
+  'Style (Poor)': 'Erp8U0zS4tkyd3wI'
+}
+
+export const TRAITS_MACROS = {
+  rich: '266Sfv7ZY2ecXK5b',
+  poor: 'pOIlh6lRZp482as2'
+}
+
 export function requirePack (collection) {
   const pack = game.packs.get(collection)
   if (!pack) {

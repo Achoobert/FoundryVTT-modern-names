@@ -4,6 +4,7 @@ import {
   TABLE_AMERICAN_MALE,
   CHARACTER_TABLES,
   TRAIT_TABLES,
+  WEALTH_TABLES,
   getTableDoc
 } from '../helpers.js'
 
@@ -28,7 +29,7 @@ export default function register (quench) {
         })
 
         it('draws one result from each trait table', async function () {
-          for (const tableId of [...Object.values(TRAIT_TABLES), ...Object.values(CHARACTER_TABLES)]) {
+          for (const tableId of [...Object.values(TRAIT_TABLES), ...Object.values(CHARACTER_TABLES), ...Object.values(WEALTH_TABLES)]) {
             const table = await getTableDoc(PACK_ROLL_TABLES, tableId)
             const draw = await table.draw({ displayChat: false })
             assert.isAtLeast(draw.results.length, 1)

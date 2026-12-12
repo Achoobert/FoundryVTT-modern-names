@@ -4,6 +4,7 @@ import {
   TABLE_AMERICAN_MALE,
   CHARACTER_TABLES,
   TRAIT_TABLES,
+  WEALTH_TABLES,
   getTableDoc,
   requirePack,
   tableResultCount
@@ -50,6 +51,16 @@ export default function register (quench) {
             const table = await getTableDoc(PACK_ROLL_TABLES, tableId)
             assert.equal(table.name, name)
             assert.equal(tableResultCount(table), 100)
+          })
+        }
+
+        for (const [name, tableId] of Object.entries(WEALTH_TABLES)) {
+          it(`${name} table has 200 unique results`, async function () {
+            const table = await getTableDoc(PACK_ROLL_TABLES, tableId)
+            assert.equal(table.name, name)
+            assert.equal(tableResultCount(table), 200)
+            const names = table.results.map(r => r.name)
+            assert.equal(new Set(names).size, names.length, 'no duplicate results')
           })
         }
       })
