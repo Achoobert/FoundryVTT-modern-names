@@ -72,12 +72,15 @@ jobs:
             '.manifest = $manifest | .download = $download' \
             ./module.json > ./module-release.json
 
+          # Zip the webpack output, not the raw sources: scripts/npc.js imports
+          # JSON templates, which browsers can't load as plain ES modules.
+          # write-ci-config --release points webpack at foundrydata/.
+          staging="foundrydata/Data/modules/$(jq -r '.id' module.json)"
+          test -f "$staging/scripts/init.js"
+          test -d "$staging/packs"
           # Ship the manifest URL inside the zip too, so the installed module
           # can check releases/latest for updates.
-          staging=$(mktemp -d)
           cp ./module-release.json "$staging/module.json"
-          cp LICENSE "$staging/"
-          cp -r scripts packs assets lang "$staging/"
           (cd "$staging" && zip -r "$GITHUB_WORKSPACE/module.zip" .)
 
           mv ./module-release.json ./module.json

@@ -6,6 +6,9 @@
 import './commands.js'
 import 'cypress-if'
 
+// Foundry v14.371+ renamed the join select to name="userId"; older builds use "userid".
+const USER_SELECT = 'select[name="userId"], select[name="userid"]'
+
 Cypress.Commands.add('loginAsGM', () => {
   cy.log('Logging in as GM')
 
@@ -15,13 +18,18 @@ Cypress.Commands.add('loginAsGM', () => {
     }
   })
 
-  cy.get('select[name="userid"]', { timeout: 120000 }).should('exist')
-  cy.get('select[name="userid"] option').then((options) => {
+  cy.get(USER_SELECT, { timeout: 120000 }).should('exist')
+  cy.get('select[name="userId"] option, select[name="userid"] option').then((options) => {
     const opts = options.toArray()
     expect(opts.length, 'join page users').to.be.greaterThan(0)
     const gm =
       opts.find((o) => /gamemaster|\[gm\]/i.test(o.text)) ?? opts[opts.length > 1 ? 1 : 0]
-    cy.get('select[name="userid"]').select(gm.value, { force: true })
+    // Foundry disables a user already logged in elsewhere.
+    expect(
+      gm.disabled,
+      `User "${gm.text}" is already logged in — close the browser tab holding that session before running Cypress`
+    ).to.eq(false)
+    cy.get(USER_SELECT).select(gm.value, { force: true })
   })
 
   cy.get('button[name="join"]', { timeout: 10000 }).should('be.visible').click({ force: true })

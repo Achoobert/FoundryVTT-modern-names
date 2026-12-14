@@ -6,7 +6,9 @@ export function applyChromeLaunchArgs (launchOptions) {
     '--disable-dev-shm-usage',
     '--use-angle=swiftshader-webgl',
     '--enable-unsafe-swiftshader',
-    '--ignore-gpu-blocklist'
+    '--ignore-gpu-blocklist',
+    // headless Chrome otherwise reports prefers-reduced-motion: reduce
+    '--force-prefers-no-reduced-motion'
   )
   return launchOptions
 }

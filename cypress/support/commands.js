@@ -3,7 +3,7 @@
 Cypress.Commands.add('loginViaUi', (user) => {
   cy.visit('/')
 
-  cy.get('select[name=userid]')
+  cy.get('select[name="userId"], select[name="userid"]')
     .select(user.name)
 
   cy.get('button[name=join]').if().click()
@@ -94,8 +94,8 @@ Cypress.Commands.add('launchTestWorldFromSetup', (worldTitle) => {
     cy.get('.progress-bar', { timeout: 180000 }).should('not.exist')
     cy.closeTourOverlay()
     // expect the 
-    cy.get('select[name="userid"] option', { timeout: 180000 }).should('exist')
-    cy.get('select[name="userid"] option').should('have.length.at.least', 1)
+    cy.get('select[name="userId"] option, select[name="userid"] option', { timeout: 180000 }).should('exist')
+    cy.get('select[name="userId"] option, select[name="userid"] option').should('have.length.at.least', 1)
   })
 })
 // class="world-select"

@@ -19,13 +19,14 @@
     "test": "cypress open",
     "test:ci": "cypress run --headless --browser chrome",
     "startDevEnv": "node scripts/sync-env-from-fvtt-config.js && node ci_scripts/install-quench.js && docker compose --project-directory docker --env-file .env up -d --force-recreate && node ci_scripts/wait-for-foundry.js",
-    "stopDevEnv": "docker compose --project-directory docker --env-file .env down -v"
+    "stopDevEnv": "docker compose --project-directory docker --env-file .env down -v",
+    "test:e2e": "cypress run --headless --browser chrome"
   },
   "license": "GPL-3.0",
   "devDependencies": {
     "classic-level": "^3.0.0",
     "copy-webpack-plugin": "^14.0.0",
-    "cypress": "^15.17.0",
+    "cypress": "^15.21.2",
     "cypress-if": "^1.13.2",
     "js-yaml": "^4.1.0",
     "webpack": "^5.76.1",

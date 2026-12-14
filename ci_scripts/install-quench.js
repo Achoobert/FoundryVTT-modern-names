@@ -20,8 +20,8 @@ const DEFAULT_TEST_SYSTEM_MANIFEST =
 
 const TEST_MODULE_IDS = ['quench', 'modern-names', 'modern-names-tests']
 
-/** Match docker-compose FOUNDRY_VERSION / CI FOUNDRY_CACHE_VERSION to avoid migration prompts. */
-const FOUNDRY_CORE_VERSION = process.env.FOUNDRY_CORE_VERSION || '14.364'
+/** Match the Foundry build in felddy/foundryvtt:latest (docker-compose) to avoid migration prompts. */
+const FOUNDRY_CORE_VERSION = process.env.FOUNDRY_CORE_VERSION || '14.371'
 
 const WORLD_DATA_DIRS = [
   'actors',
